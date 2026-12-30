@@ -1,0 +1,25 @@
+package.json
+  s_90d4596adc225e::t_9d369309eeb896 32
+src/api/client.ts
+  s_90d4596adc225e::t_54ee5b9ac0bd91 76-79,135-137
+src/api/pools.ts
+  s_90d4596adc225e::t_7cc4e348066ee1 9,69-72,74,78-92,95
+test/api/pools.test.mjs
+  s_90d4596adc225e::t_5c144d7f4a8764 1-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "4a002e78b4500870c13ce1f7e028f064ce3cf15e",
+  "prompts": {},
+  "sessions": {
+    "s_90d4596adc225e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c58d-6e80-7623-a215-561e5a162a4a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "er.wang <er.wang@lunarax.io>"
+    }
+  }
+}
