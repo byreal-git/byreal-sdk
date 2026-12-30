@@ -1,0 +1,16 @@
+package-lock.json
+  h_d31d7ec01c5d56 3,9
+package.json
+  h_d31d7ec01c5d56 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "a44a331429f17596d2cc8ea8b3da12023c9cf614",
+  "prompts": {},
+  "humans": {
+    "h_d31d7ec01c5d56": {
+      "author": "er.wang <er.wang@lunarax.io>"
+    }
+  }
+}
