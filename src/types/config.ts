@@ -7,7 +7,7 @@ import type { ApiClient } from "../api/client.js";
 // ============================================
 
 export interface ByrealSDKConfig {
-  /** API base URL (default: 'https://api2.byreal.io') */
+  /** API base URL (default: 'https://api.byreal.io') */
   apiBaseUrl?: string;
   /** API request timeout in ms (default: 30000) */
   apiTimeout?: number;

@@ -232,7 +232,7 @@ For advanced use cases, you can access the API client directly:
 ```typescript
 import { ApiClient, API_ENDPOINTS } from "@byreal-io/byreal-sdk/api";
 
-const client = new ApiClient({ baseUrl: "https://api2.byreal.io" });
+const client = new ApiClient({ baseUrl: "https://api.byreal.io" });
 
 // Call any endpoint directly
 const result = await client.get(API_ENDPOINTS.POOLS_LIST, {

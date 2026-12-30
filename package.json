@@ -22,15 +22,17 @@
   },
   "files": [
     "dist",
+    "skills/",
     "package.json"
   ],
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node scripts/generate-version.mjs && tsc",
+    "dev": "node scripts/generate-version.mjs && tsc --watch",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.ts\" \"examples/**/*.ts\"",
     "prepublishOnly": "npm run build",
-    "postversion": "git push && git push --tags"
+    "release:stable": "node scripts/release.mjs stable",
+    "release:beta": "node scripts/release.mjs beta"
   },
   "dependencies": {
     "@byreal-io/byreal-clmm-sdk": "^0.2.2",
@@ -56,7 +58,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/byreal-io/byreal-sdk"
+    "url": "git+https://github.com/byreal-git/byreal-sdk.git"
   },
   "keywords": [
     "byreal",

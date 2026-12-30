@@ -50,7 +50,7 @@ export class ByrealSDK {
 
   constructor(options: ByrealSDKOptions) {
     const config: Required<ByrealSDKConfig> = {
-      apiBaseUrl: options.config?.apiBaseUrl ?? "https://api2.byreal.io",
+      apiBaseUrl: options.config?.apiBaseUrl ?? "https://api.byreal.io",
       apiTimeout: options.config?.apiTimeout ?? 30000,
       defaultSlippageBps: options.config?.defaultSlippageBps ?? 200,
       defaultPriorityFeeMicroLamports: options.config?.defaultPriorityFeeMicroLamports ?? 50000,

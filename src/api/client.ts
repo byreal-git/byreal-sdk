@@ -2,6 +2,8 @@ import type { Result } from "../types/common.js";
 import type { ByrealError } from "../errors/errors.js";
 import { networkError, apiError } from "../errors/errors.js";
 import { ok, err } from "../types/common.js";
+import { getRequestDeviceId } from "./device.js";
+import { VERSION } from "../version.js";
 
 // ============================================
 // API Client Configuration
@@ -21,17 +23,22 @@ export interface ApiClientConfig {
 export class ApiClient {
   private baseUrl: string;
   private timeout: number;
-  private headers: Record<string, string>;
+  private headers: Headers;
   private debug: boolean;
 
   constructor(config: ApiClientConfig) {
     this.baseUrl = config.baseUrl.replace(/\/$/, "");
     this.timeout = config.timeout ?? 30000;
-    this.headers = {
+    this.headers = new Headers({
       "Content-Type": "application/json",
-      "User-Agent": "byreal-sdk",
-      ...config.headers,
-    };
+      "User-Agent": `byreal-sdk/${VERSION}`,
+    });
+    for (const [name, value] of Object.entries(config.headers ?? {})) {
+      this.headers.set(name, value);
+    }
+    if (!this.headers.has("byreal-device-id")) {
+      this.headers.set("byreal-device-id", getRequestDeviceId());
+    }
     this.debug = config.debug ?? false;
   }
 
