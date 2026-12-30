@@ -1,0 +1,39 @@
+.github/workflows/release.yml
+  s_5e2d4684c18c81::t_42a45c4603b8a9 1-75
+README.md
+  s_5e2d4684c18c81::t_0966731cc34ce8 235
+package.json
+  s_5e2d4684c18c81::t_f82fa2b60947ec 25,29-30,34-35,61
+scripts/generate-version.mjs
+  s_5e2d4684c18c81::t_c7681785214b95 1-13
+scripts/release.mjs
+  s_5e2d4684c18c81::t_765970c7657334 1-69
+skills/byreal-sdk-api/SKILL.md
+  s_5e2d4684c18c81::t_82b36e87454a67 1-55
+src/api/client.ts
+  s_5e2d4684c18c81::t_c13795b2a3add1 5-6,26,32,34-41
+src/api/device.ts
+  s_5e2d4684c18c81::t_b512eeb7536fa7 1-27
+src/byreal.ts
+  s_5e2d4684c18c81::t_6a759aee562ae8 53
+src/types/config.ts
+  s_5e2d4684c18c81::t_1bcd4faf7d96f6 10
+src/version.ts
+  s_5e2d4684c18c81::t_a796ba23fa4f72 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "5261f959a226232a988d6a9192f54521fa610e14",
+  "prompts": {},
+  "sessions": {
+    "s_5e2d4684c18c81": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c0c4-b21d-70e2-b89d-ae153af5c0a1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "er.wang <er.wang@lunarax.io>"
+    }
+  }
+}
