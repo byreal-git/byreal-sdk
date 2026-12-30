@@ -29,6 +29,7 @@
     "build": "node scripts/generate-version.mjs && tsc",
     "dev": "node scripts/generate-version.mjs && tsc --watch",
     "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/**/*.test.mjs",
     "format": "prettier --write \"src/**/*.ts\" \"examples/**/*.ts\"",
     "prepublishOnly": "npm run build",
     "release:stable": "node scripts/release.mjs stable",

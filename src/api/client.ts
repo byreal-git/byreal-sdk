@@ -73,7 +73,10 @@ export class ApiClient {
     }
   }
 
-  async post<T>(endpoint: string, body: Record<string, unknown>): Promise<Result<T, ByrealError>> {
+  async post<T>(
+    endpoint: string,
+    body: Record<string, unknown> | readonly unknown[],
+  ): Promise<Result<T, ByrealError>> {
     try {
       const url = this.buildUrl(endpoint);
       if (this.debug) {
@@ -129,7 +132,9 @@ export class ApiClient {
     }
     if (error instanceof Error) {
       if ("code" in error) {
-        return networkError(error.message, { code: (error as NodeJS.ErrnoException).code });
+        return networkError(error.message, {
+          code: (error as NodeJS.ErrnoException).code,
+        });
       }
       return networkError(error.message);
     }
